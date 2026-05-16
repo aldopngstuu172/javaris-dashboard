@@ -1,0 +1,582 @@
+/* ========================================
+   ROOT
+======================================== */
+
+:root {
+
+  --primary:
+    #2563EB;
+
+  --primary-light:
+    #60A5FA;
+
+  --secondary:
+    #38BDF8;
+
+  --cyan:
+    #06B6D4;
+
+  --accent:
+    #FBBF24;
+
+  --purple:
+    #8B5CF6;
+
+  --danger:
+    #F43F5E;
+
+  --success:
+    #10B981;
+
+  --bg:
+    #EEF4FB;
+
+  --bg-soft:
+    #FFFFFF;
+
+  --text:
+    #0F172A;
+
+  --muted:
+    #64748B;
+
+  --glass:
+    rgba(255,255,255,0.72);
+
+  --glass-strong:
+    rgba(255,255,255,0.9);
+
+  --border:
+    rgba(148,163,184,0.16);
+
+  --shadow:
+    0 20px 60px rgba(15,23,42,0.08);
+
+}
+
+/* ========================================
+   GLOBAL
+======================================== */
+
+* {
+
+  margin: 0;
+  padding: 0;
+
+  box-sizing:
+    border-box;
+
+}
+
+html {
+
+  scroll-behavior:
+    smooth;
+
+}
+
+body {
+
+  font-family:
+    'Inter',
+    sans-serif;
+
+  background:
+    linear-gradient(
+      180deg,
+      #F8FBFF,
+      #EDF4FC
+    );
+
+  color:
+    var(--text);
+
+  overflow-x:
+    hidden;
+
+  min-height:
+    100vh;
+
+}
+
+button {
+
+  border: none;
+
+  outline: none;
+
+  cursor: pointer;
+
+  font-family:
+    'Inter',
+    sans-serif;
+
+}
+
+img {
+
+  display: block;
+
+  width: 100%;
+
+}
+
+canvas {
+
+  width: 100% !important;
+
+  height: 220px !important;
+
+}
+
+/* ========================================
+   MAP
+======================================== */
+
+#map {
+
+  position: fixed;
+
+  inset: 0;
+
+  width: 100vw;
+
+  height: 100vh;
+
+  z-index: 1;
+
+}
+
+/* ========================================
+   MAP OVERLAY
+======================================== */
+
+.map-overlay {
+
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 2;
+
+  background:
+    linear-gradient(
+      90deg,
+      rgba(248,250,252,0.68),
+      rgba(248,250,252,0.18)
+    );
+
+  pointer-events: none;
+
+}
+
+.map-gradient {
+
+  position: fixed;
+
+  inset: 0;
+
+  z-index: 3;
+
+  background:
+    radial-gradient(
+      circle at top left,
+      rgba(96,165,250,0.16),
+      transparent 35%
+    );
+
+  pointer-events: none;
+
+}
+
+/* ========================================
+   LEAFLET
+======================================== */
+
+.leaflet-container {
+
+  background:
+    #F8FAFC;
+
+  font-family:
+    'Inter',
+    sans-serif;
+
+}
+
+.leaflet-control-container {
+
+  z-index: 10;
+
+}
+
+.leaflet-top.leaflet-right {
+
+  top: 18px;
+  right: 18px;
+
+}
+
+.leaflet-control-zoom {
+
+  border: none !important;
+
+  box-shadow: none !important;
+
+}
+
+.leaflet-control-zoom a {
+
+  width: 42px !important;
+
+  height: 42px !important;
+
+  line-height: 42px !important;
+
+  margin-bottom: 10px !important;
+
+  border-radius: 14px !important;
+
+  background:
+    rgba(255,255,255,0.92) !important;
+
+  color:
+    #0F172A !important;
+
+  border:
+    1px solid rgba(148,163,184,0.18) !important;
+
+  box-shadow:
+    0 12px 30px rgba(15,23,42,0.08);
+
+}
+
+.leaflet-control-zoom a:hover {
+
+  background:
+    white !important;
+
+}
+
+.leaflet-control-attribution {
+
+  background:
+    rgba(255,255,255,0.9) !important;
+
+  color:
+    #475569 !important;
+
+  border-radius:
+    10px 0 0 0;
+
+}
+
+.leaflet-popup-content-wrapper {
+
+  border-radius:
+    20px;
+
+  background:
+    rgba(255,255,255,0.96);
+
+  color:
+    #0F172A;
+
+  backdrop-filter:
+    blur(20px);
+
+  border:
+    1px solid rgba(148,163,184,0.14);
+
+  box-shadow:
+    0 18px 40px rgba(15,23,42,0.12);
+
+}
+
+.leaflet-popup-tip {
+
+  background:
+    rgba(255,255,255,0.96);
+
+}
+
+/* ========================================
+   GEOJSON
+======================================== */
+
+.subbasin-layer {
+
+  filter:
+    drop-shadow(
+      0 0 10px rgba(37,99,235,0.12)
+    );
+
+}
+
+.stream-layer {
+
+  filter:
+    drop-shadow(
+      0 0 8px rgba(6,182,212,0.18)
+    );
+
+}
+
+/* ========================================
+   STATION MARKER
+======================================== */
+
+.station-marker {
+
+  width: 18px;
+  height: 18px;
+
+  border-radius:
+    50%;
+
+  border:
+    3px solid white;
+
+  box-shadow:
+    0 10px 20px rgba(15,23,42,0.18);
+
+}
+
+.station-active {
+
+  background:
+    #10B981;
+
+}
+
+.station-offline {
+
+  background:
+    #F43F5E;
+
+}
+
+/* ========================================
+   MAP LEGEND
+======================================== */
+
+.map-legend {
+
+  position: fixed;
+
+  right: 28px;
+
+  bottom: 28px;
+
+  width: 250px;
+
+  z-index: 1000;
+
+  padding: 24px;
+
+  border-radius: 28px;
+
+  background:
+    rgba(255,255,255,0.82);
+
+  backdrop-filter:
+    blur(24px);
+
+  border:
+    1px solid rgba(148,163,184,0.12);
+
+  box-shadow:
+    0 20px 60px rgba(15,23,42,0.08);
+
+}
+
+.map-legend h4 {
+
+  font-size: 16px;
+
+  font-weight: 700;
+
+  margin-bottom: 18px;
+
+  color:
+    #0F172A;
+
+}
+
+.legend-item {
+
+  display: flex;
+
+  align-items: center;
+
+  gap: 12px;
+
+  margin-bottom: 14px;
+
+  color:
+    #475569;
+
+  font-size: 13px;
+
+}
+
+.legend-dot {
+
+  width: 12px;
+  height: 12px;
+
+  border-radius:
+    50%;
+
+}
+
+.active-dot {
+
+  background:
+    #10B981;
+
+}
+
+.inactive-dot {
+
+  background:
+    #F43F5E;
+
+}
+
+.legend-line {
+
+  width: 22px;
+
+  height: 4px;
+
+  border-radius:
+    999px;
+
+  background:
+    #06B6D4;
+
+}
+
+.legend-polygon {
+
+  width: 18px;
+
+  height: 18px;
+
+  border-radius:
+    6px;
+
+  border:
+    2px solid #3B82F6;
+
+  background:
+    rgba(59,130,246,0.16);
+
+}
+
+/* ========================================
+   POPUP
+======================================== */
+
+.station-popup {
+
+  min-width: 180px;
+
+}
+
+.station-popup h3 {
+
+  font-size: 15px;
+
+  margin-bottom: 12px;
+
+  color:
+    #0F172A;
+
+}
+
+.station-popup p {
+
+  margin-bottom: 8px;
+
+  font-size: 13px;
+
+  color:
+    #475569;
+
+}
+
+/* ========================================
+   PAGE VISIBILITY
+======================================== */
+
+.main-page {
+
+  position: relative;
+
+  z-index: 20;
+
+  margin-left: 140px;
+
+  padding: 48px;
+
+  min-height:
+    100vh;
+
+  display: none;
+
+}
+
+.main-page.active-page {
+
+  display: block;
+
+}
+
+.hidden-panel {
+
+  display: none !important;
+
+}
+
+/* ========================================
+   SCROLLBAR
+======================================== */
+
+::-webkit-scrollbar {
+
+  width: 6px;
+
+}
+
+::-webkit-scrollbar-thumb {
+
+  background:
+    rgba(148,163,184,0.3);
+
+  border-radius:
+    999px;
+
+}
+
+::-webkit-scrollbar-track {
+
+  background:
+    transparent;
+
+}
+
+/* ========================================
+   MAP STATE
+======================================== */
+
+.map-hidden {
+
+  opacity: 0;
+
+  visibility: hidden;
+
+  pointer-events: none;
+
+}

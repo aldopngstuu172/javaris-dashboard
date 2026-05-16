@@ -1,0 +1,154 @@
+.metric-card,
+.dashboard-card,
+.info-card,
+.home-info-card,
+.team-card,
+.nav-button,
+.telemetry-box,
+.status-box,
+.inactive-card {
+
+  transition:
+    all 0.3s ease;
+
+}
+
+/* ========================================
+   CARD HOVER
+======================================== */
+
+.metric-card:hover,
+.dashboard-card:hover,
+.home-info-card:hover,
+.team-card:hover,
+.info-card:hover {
+
+  transform:
+    translateY(-4px);
+
+  box-shadow:
+    0 24px 60px rgba(15,23,42,0.08);
+
+  border:
+    1px solid rgba(59,130,246,0.18);
+
+}
+
+/* ========================================
+   NAVIGATION
+======================================== */
+
+.nav-button:hover {
+
+  transform:
+    translateY(-2px);
+
+  border:
+    1px solid rgba(59,130,246,0.2);
+
+  color:
+    #2563EB;
+
+}
+
+.nav-button.active:hover {
+
+  color:
+    white;
+
+}
+
+/* ========================================
+   TELEMETRY
+======================================== */
+
+.telemetry-box:hover,
+.status-box:hover {
+
+  border:
+    1px solid rgba(59,130,246,0.18);
+
+}
+
+/* ========================================
+   ONLINE INDICATOR
+======================================== */
+
+.online-indicator {
+
+  animation:
+    pulse 2s infinite;
+
+}
+
+/* ========================================
+   HERO EFFECT
+======================================== */
+
+.hero-title {
+
+  animation:
+    fadeUp 0.8s ease;
+
+}
+
+.hero-heading {
+
+  animation:
+    fadeUp 1s ease;
+
+}
+
+/* ========================================
+   KEYFRAMES
+======================================== */
+
+@keyframes pulse {
+
+  0% {
+
+    opacity: 1;
+
+    transform: scale(1);
+
+  }
+
+  50% {
+
+    opacity: 0.4;
+
+    transform: scale(1.4);
+
+  }
+
+  100% {
+
+    opacity: 1;
+
+    transform: scale(1);
+
+  }
+
+}
+
+@keyframes fadeUp {
+
+  from {
+
+    opacity: 0;
+
+    transform:
+      translateY(20px);
+
+  }
+
+  to {
+
+    opacity: 1;
+
+    transform:
+      translateY(0);
+
+  }
+
+}

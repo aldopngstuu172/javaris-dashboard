@@ -1,0 +1,964 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <meta
+    name="viewport"
+    content="width=device-width, initial-scale=1.0"
+  />
+
+  <title>
+    JAVARIS GIS Dashboard
+  </title>
+
+  <!-- GOOGLE FONT -->
+
+  <link
+    rel="preconnect"
+    href="https://fonts.googleapis.com"
+  />
+
+  <link
+    rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin
+  />
+
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+
+  <!-- FONT AWESOME -->
+
+  <link
+    rel="stylesheet"
+    href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css"
+  />
+
+  <!-- LEAFLET -->
+
+  <link
+    rel="stylesheet"
+    href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+  />
+
+  <!-- CUSTOM CSS -->
+
+  <link
+    rel="stylesheet"
+    href="./src/css/style.css"
+  />
+
+  <link
+    rel="stylesheet"
+    href="./src/css/dashboard.css"
+  />
+
+  <link
+    rel="stylesheet"
+    href="./src/css/animations.css"
+  />
+
+</head>
+
+<body class="home-mode">
+
+  <!-- =====================================
+       MAP
+  ====================================== -->
+
+  <div id="map"></div>
+  <div class="page-overlay"></div>
+
+  <!-- =====================================
+       LEFT NAVIGATION
+  ====================================== -->
+
+  <aside class="sidebar-navigation">
+
+    <!-- LOGO -->
+
+    <div class="navigation-top">
+
+      <div class="logo-frame">
+
+        <img
+          src="/images/logo-javaris.png"
+          alt="JAVARIS Logo"
+          class="logo-image"
+        />
+
+      </div>
+
+      <div class="logo-info">
+
+        <h1 class="logo-title">
+          JAVARIS
+        </h1>
+
+        <p class="logo-subtitle">
+
+          Jakarta Variable Risk
+          Intelligence System
+
+        </p>
+
+      </div>
+
+    </div>
+
+    <!-- MENU -->
+
+    <nav class="main-navigation">
+
+      <button
+        class="nav-button active"
+        data-section="homeSection"
+      >
+
+        <i class="fa-solid fa-house"></i>
+
+        <span>
+          Beranda
+        </span>
+
+      </button>
+
+      <button
+        class="nav-button"
+        data-section="monitoringSection"
+      >
+
+        <i class="fa-solid fa-map-location-dot"></i>
+
+        <span>
+          Monitoring
+        </span>
+
+      </button>
+
+      <button
+        class="nav-button"
+        data-section="otherSection"
+      >
+
+        <i class="fa-solid fa-chart-line"></i>
+
+        <span>
+          Lainnya
+        </span>
+
+      </button>
+
+    </nav>
+
+  </aside>
+
+  <!-- =====================================
+       HOME PAGE
+  ====================================== -->
+
+  <main
+    id="homeSection"
+    class="main-page active-page"
+  >
+
+    <section class="home-hero">
+
+      <div class="hero-badge">
+
+        SMART FLOOD MONITORING PLATFORM
+
+      </div>
+
+      <h1 class="hero-title">
+
+        JAVARIS
+
+      </h1>
+
+      <h2 class="hero-heading">
+
+        Inovasi Kendali Prediktif Banjir Berbasis Machine Learning, Fuzzy Logic, Dan Scada
+
+      </h2>
+
+      <p class="hero-description">
+
+        JAVARIS merupakan platform
+        pemantauan hidrologi berbasis
+        kecerdasan buatan yang
+        mengintegrasikan telemetry,
+        GIS, machine learning LSTM,
+        dan simulasi banjir untuk
+        mendukung sistem peringatan
+        dini banjir di wilayah
+        Cilincing Jakarta Utara.
+
+      </p>
+
+    </section>
+
+    <!-- =====================================
+         OBJECTIVE
+    ====================================== -->
+
+    <section class="home-card-grid">
+
+      <div class="home-info-card">
+
+        <div class="home-card-icon blue-gradient">
+
+          <i class="fa-solid fa-water"></i>
+
+        </div>
+
+        <h3>
+          Monitoring Realtime
+        </h3>
+
+        <p>
+
+          Monitoring tinggi muka air,
+          curah hujan, dan kondisi
+          watershed secara realtime.
+
+        </p>
+
+      </div>
+
+      <div class="home-info-card">
+
+        <div class="home-card-icon cyan-gradient">
+
+          <i class="fa-solid fa-brain"></i>
+
+        </div>
+
+        <h3>
+          Prediksi AI LSTM
+        </h3>
+
+        <p>
+
+          Sistem prediksi banjir
+          berbasis Long Short-Term Memory
+          untuk forecasting debit
+          dan Rendaman.
+
+        </p>
+
+      </div>
+
+      <div class="home-info-card">
+
+        <div class="home-card-icon yellow-gradient">
+
+          <i class="fa-solid fa-map"></i>
+
+        </div>
+
+        <h3>
+          Integrasi GIS
+        </h3>
+
+        <p>
+
+          Integrasi peta watershed,
+          jaringan sungai, dan titik
+          telemetry berbasis Leaflet GIS.
+
+        </p>
+
+      </div>
+
+    </section>
+
+    <!-- =====================================
+         TEAM SECTION
+    ====================================== -->
+
+    <section class="team-section">
+
+      <div class="section-heading">
+
+        <h2>
+          Tim Pengembang
+        </h2>
+
+        <p>
+
+          JAVARIS dikembangkan sebagai
+          platform monitoring banjir
+          cerdas berbasis data,
+          machine learning, dan GIS.
+
+        </p>
+
+      </div>
+
+      <div class="team-card">
+
+        <img
+          src="/images/team-photo.jpg"
+          alt="Team JAVARIS"
+          class="team-image"
+        />
+
+        <div class="team-content">
+
+          <h3>
+            Tim WARBIRISASI
+          </h3>
+
+          <p>
+
+            Platform ini dikembangkan
+            oleh tim yang
+            berfokus pada pengembangan
+            sistem mitigasi bencana,
+            AI hidrologi, GIS,
+            dan smart system.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- =====================================
+       MONITORING PAGE
+  ====================================== -->
+
+  <aside
+    id="monitoringSection"
+    class="floating-sidebar main-page"
+  >
+
+    <!-- HEADER -->
+
+    <div class="sidebar-top">
+
+      <div class="telemetry-wrapper">
+
+        <div class="telemetry-box">
+
+          <span class="telemetry-label">
+            TELEMETRY
+          </span>
+
+          <span
+            id="telemetrySource"
+            class="telemetry-value"
+          >
+            REALTIME
+          </span>
+
+        </div>
+
+        <div class="status-box">
+
+          <span class="online-indicator"></span>
+
+          ONLINE
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <!-- =====================================
+         ACTIVE STATION PANEL
+    ====================================== -->
+
+    <div
+      id="activeMonitoringPanel"
+      class="active-monitoring-panel"
+    >
+
+      <!-- METRIC GRID -->
+
+      <section class="metric-grid">
+
+        <!-- RAINFALL -->
+
+        <div class="metric-card">
+
+          <div class="metric-header">
+
+            <h3>
+              Rainfall (Ensemble: Observation and GPM)
+            </h3>
+
+            <div class="metric-icon blue-icon">
+
+              <i class="fa-solid fa-cloud-rain"></i>
+
+            </div>
+
+          </div>
+
+          <h1
+            id="rainfallValue"
+            class="metric-value blue"
+          >
+            --
+          </h1>
+
+          <p
+            id="rainfallStatus"
+            class="metric-status"
+          >
+            Waiting telemetry...
+          </p>
+
+        </div>
+
+        <!-- WATER -->
+
+        <div class="metric-card">
+
+          <div class="metric-header">
+
+            <h3>
+              Water Level
+            </h3>
+
+            <div class="metric-icon yellow-icon">
+
+              <i class="fa-solid fa-water"></i>
+
+            </div>
+
+          </div>
+
+          <h1
+            id="waterLevelValue"
+            class="metric-value yellow"
+          >
+            --
+          </h1>
+
+          <p
+            id="waterStatus"
+            class="metric-status"
+          >
+            Waiting telemetry...
+          </p>
+
+        </div>
+
+        <!-- FORECAST -->
+
+        <div class="metric-card">
+
+          <div class="metric-header">
+
+            <h3>
+              Forecast Water Level
+            </h3>
+
+            <div class="metric-icon purple-icon">
+
+              <i class="fa-solid fa-wave-square"></i>
+
+            </div>
+
+          </div>
+
+          <h1
+            id="futureWaterLevelValue"
+            class="metric-value purple"
+          >
+            --
+          </h1>
+
+          <p class="metric-status">
+
+            Prediksi 2 jam ke depan
+
+          </p>
+
+        </div>
+
+        <!-- RISK -->
+
+        <div class="metric-card">
+
+          <div class="metric-header">
+
+            <h3>
+              Flood Risk
+            </h3>
+
+            <div class="metric-icon red-icon">
+
+              <i class="fa-solid fa-triangle-exclamation"></i>
+
+            </div>
+
+          </div>
+
+          <h1
+            id="riskStatus"
+            class="metric-value red"
+          >
+            --
+          </h1>
+
+          <p class="metric-status">
+
+            Klasifikasi Status
+
+          </p>
+
+        </div>
+
+      </section>
+
+      <!-- =====================================
+           CHARTS
+      ====================================== -->
+
+      <section class="chart-section">
+
+        <!-- WATER -->
+
+        <div class="dashboard-card">
+
+          <div class="card-header">
+
+            <h3>
+              Ketinggian Air Terkini (m)
+            </h3>
+
+            <span class="yellow-badge">
+              AWLR
+            </span>
+
+          </div>
+
+          <div class="chart-wrapper">
+
+            <canvas id="waterChart"></canvas>
+
+          </div>
+
+        </div>
+
+        <!-- FORECAST -->
+
+        <div class="dashboard-card">
+
+          <div class="card-header">
+
+            <h3>
+              Prediksi Ketinggian Air (m)
+            </h3>
+
+            <span class="purple-badge">
+              + 2 Jam
+            </span>
+
+          </div>
+
+          <div class="chart-wrapper">
+
+            <canvas id="waterForecastChart"></canvas>
+
+          </div>
+
+        </div>
+
+        <!-- DISCHARGE -->
+
+        <div class="dashboard-card">
+
+          <div class="card-header">
+
+            <h3>
+              Prediksi Debit (m^3)
+            </h3>
+
+            <span class="card-badge">
+              + 2 Jam
+            </span>
+
+          </div>
+
+          <div class="chart-wrapper">
+
+            <canvas id="predictionChart"></canvas>
+
+          </div>
+
+        </div>
+
+        <!-- INUNDATION -->
+
+        <div class="dashboard-card">
+
+          <div class="card-header">
+
+            <h3>
+              Prediksi Rendaman (km^2)
+            </h3>
+
+            <span class="red-badge">
+              + 2 Jam
+            </span>
+
+          </div>
+
+          <div class="chart-wrapper">
+
+            <canvas id="inundationChart"></canvas>
+
+          </div>
+
+        </div>
+
+      </section>
+
+      <!-- =====================================
+           AI INSIGHT
+      ====================================== -->
+
+      <section class="dashboard-card ai-panel">
+
+        <div class="card-header">
+
+          <h3>
+            Insight
+          </h3>
+
+          <span class="yellow-badge">
+            Summary
+          </span>
+
+        </div>
+
+        <div class="ai-insight">
+
+          <h2 id="aiHeadline">
+
+            Waiting AI prediction...
+
+          </h2>
+
+          <p id="aiDescription">
+
+            LSTM prediction engine initialized.
+
+          </p>
+
+        </div>
+
+        <div class="info-grid">
+          <div class="info-card">
+
+            <span>
+              Rekomendasi Pompa
+            </span>
+
+            <h4 id="pumpStatus">
+
+            <i class="fa-solid fa-fan"></i>
+
+            --
+
+            </h4>
+
+          </div>
+
+          <div class="info-card">
+
+            <span>
+              Tingkat Kepercayaan
+            </span>
+
+            <h4 id="confidenceValue">
+              --
+            </h4>
+
+          </div>
+
+          <div class="info-card">
+
+            <span>
+              Risk Score
+            </span>
+
+            <h4 id="riskScore">
+              --
+            </h4>
+
+          </div>
+
+          <div class="info-card">
+
+            <span>
+              Area Rendaman
+            </span>
+
+            <h4 id="inundationValue">
+              --
+            </h4>
+
+          </div>
+
+        </div>
+
+      </section>
+
+    </div>
+
+    <!-- =====================================
+         INACTIVE STATION PANEL
+    ====================================== -->
+
+    <div
+      id="inactiveMonitoringPanel"
+      class="inactive-panel"
+      style="display: none;"
+    >
+
+      <div class="inactive-card">
+
+        <div class="inactive-icon">
+
+          <i class="fa-solid fa-screwdriver-wrench"></i>
+
+        </div>
+
+        <h2 id="inactiveStationTitle">
+
+          AWLR CILINCING 02
+
+        </h2>
+
+        <p>
+
+          Stasiun sedang
+          dalam proses maintenance.
+
+          Monitoring realtime,
+          AI prediction,
+          dan visualisasi chart
+          sementara tidak tersedia.
+
+        </p>
+
+      </div>
+
+    </div>
+
+  </aside>
+
+  <!-- =====================================
+       OTHER PAGE
+  ====================================== -->
+
+  <main
+    id="otherSection"
+    class="main-page"
+  >
+
+    <section class="section-heading">
+
+      <h2>
+        Evaluasi dan Simulasi Model
+      </h2>
+
+      <p>
+
+        Analisis performa model LSTM,
+        evaluasi RMSE, serta simulasi
+        rendaman banjir berbasis GIS.
+
+      </p>
+
+    </section>
+
+    <!-- =====================================
+         EVALUATION
+    ====================================== -->
+
+    <section class="other-grid">
+
+      <!-- LSTM -->
+
+      <div class="dashboard-card evaluation-card">
+
+        <div class="card-header">
+
+          <h3>
+            Hasil Train LSTM: Curah Hujan
+          </h3>
+
+          <span class="card-badge">
+            RMSE 0.53
+          </span>
+
+        </div>
+
+        <img
+          src="/images/lstm-evaluation.png"
+          alt="LSTM Evaluation"
+          class="evaluation-image"
+        />
+
+        <div class="evaluation-description">
+
+          <p>
+
+            Hasil training LSTM pada parameter SPI memperlihatkan performa model yang stabil dalam mengenali pola intensitas curah hujan. Nilai RMSE yang kecil menunjukkan tingkat error prediksi yang rendah sehingga model mampu merepresentasikan kondisi hujan dengan cukup akurat untuk mendukung sistem peringatan dini banjir.
+
+          </p>
+
+        </div>
+
+      </div>
+
+      <!-- RMSE -->
+
+      <div class="dashboard-card evaluation-card">
+
+        <div class="card-header">
+
+          <h3>
+            Hasil Train LSTM: Muka Air Sungai
+          </h3>
+
+          <span class="yellow-badge">
+            RMSE 0.15
+          </span>
+
+        </div>
+
+        <img
+          src="/images/rmse-chart.png"
+          alt="RMSE Chart"
+          class="evaluation-image"
+        />
+
+        <div class="evaluation-description">
+
+          <p>
+
+            Model LSTM pada parameter SRI menunjukkan kemampuan yang baik dalam mempelajari pola perubahan debit dan tinggi muka air secara temporal. Nilai RMSE yang rendah mengindikasikan bahwa hasil prediksi model cukup dekat dengan data observasi aktual sehingga layak digunakan untuk forecasting banjir jangka pendek.
+
+          </p>
+
+        </div>
+
+      </div>
+
+    </section>
+
+    <!-- =====================================
+         VIDEO
+    ====================================== -->
+
+    <section class="dashboard-card video-card">
+
+      <div class="card-header">
+
+        <h3>
+          Simulasi Rendaman Banjir
+        </h3>
+
+        <span class="red-badge">
+          HEC-RAS
+        </span>
+
+      </div>
+
+      <video
+        class="simulation-video"
+        autoplay
+        muted
+        loop
+        playsinline
+      >
+
+        <source
+          src="/videos/simulation.mp4"
+          type="video/mp4"
+        />
+
+    </section>
+
+  </main>
+
+  <!-- =====================================
+       MAP LEGEND
+  ====================================== -->
+
+  <div class="map-legend monitoring-only">
+
+    <h4>
+      Cilincing River Station
+    </h4>
+
+    <div class="legend-item">
+
+      <span class="legend-dot active-dot"></span>
+
+      Active Station
+
+    </div>
+
+    <div class="legend-item">
+
+      <span class="legend-dot inactive-dot"></span>
+
+      Under Maintenance
+
+    </div>
+
+    <div class="legend-item">
+
+      <span class="legend-line"></span>
+
+      River Network
+
+    </div>
+
+    <div class="legend-item">
+
+      <span class="legend-polygon"></span>
+
+      Sub Watershed
+
+    </div>
+
+  </div>
+
+  <!-- =====================================
+       LEAFLET
+  ====================================== -->
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+
+  <!-- =====================================
+       MAIN JS
+  ====================================== -->
+
+  <script
+    type="module"
+    src="./src/js/main.js"
+  ></script>
+
+</body>
+
+</html>
